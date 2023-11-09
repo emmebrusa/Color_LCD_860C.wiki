@@ -3,10 +3,10 @@ Welcome to the open source firmware TSDZ2-Smart-EBike-860C Color_LCD wiki!
 
 Before using the software, carefully read the following manual and the displayed wiki:
 
-https://github.com/emmebrusa/TSDZ2-Smart-EBike-860C/blob/master/manuals/TSDZ2-OSF-V20.1C.4-4-860C-Display-Configuration-Guide.pdf
+Updated manuals:
+[https://github.com/emmebrusa/TSDZ2-Smart-EBike-860C/blob/master/manuals/TSDZ2-OSF-V20.1C.4-4-860C-Display-Configuration-Guide.pdf](https://github.com/emmebrusa/TSDZ2-Smart-EBike-860C/blob/master/manuals/TSDZ2-OSF-V20.1C.4-4-860C-Display-Configuration-Guide.pdf)
 
 This is just a summary:
-
 
 ## **Set assist mode**
 
